@@ -1,0 +1,85 @@
+.form-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.form-row > * {
+  flex: 1;
+  min-width: 200px;
+}
+
+.search-bar {
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px dashed rgba(15, 23, 42, 0.12);
+}
+
+.error-text {
+  color: var(--danger-700);
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.success-text {
+  color: var(--success-700);
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.input-inline {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.soft-button {
+  background: rgba(15, 23, 42, 0.08);
+  color: var(--ink-900);
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  font-weight: 600;
+  transition: all 160ms ease;
+}
+
+.soft-button:hover {
+  background: rgba(37, 99, 235, 0.1);
+  border-color: rgba(37, 99, 235, 0.4);
+  box-shadow: none;
+  transform: translateY(-1px);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--accent-500);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
+.badge-outline {
+  background: transparent;
+  color: var(--accent-500);
+  border: 1px solid rgba(37, 99, 235, 0.4);
+}
+
+.sr-only {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
