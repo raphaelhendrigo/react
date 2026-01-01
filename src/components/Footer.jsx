@@ -8,11 +8,11 @@ function Footer({ author, note }) {
         <p className="muted">{note}</p>
       </div>
       <div className="helper">
-        <span className="kbd">Cloud</span>
-        <span className="kbd">Dados</span>
-        <span className="kbd">IA</span>
-        <span className="kbd">App</span>
-        <span className="kbd">SecOps</span>
+        <span className="kbd">JSX</span>
+        <span className="kbd">Componentes</span>
+        <span className="kbd">Hooks</span>
+        <span className="kbd">HTTP</span>
+        <span className="kbd">Deploy</span>
       </div>
     </footer>
   );

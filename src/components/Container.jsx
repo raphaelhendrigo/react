@@ -5,7 +5,7 @@ function Container({ children, pageTitle, pageSubtitle, pageTag }) {
     <main className="container">
       <div className="page-header">
         <div>
-          <p className="eyebrow">Painel corporativo</p>
+          <p className="eyebrow">Projeto final do curso</p>
           <h2>{pageTitle}</h2>
           {pageSubtitle ? <p className="muted">{pageSubtitle}</p> : null}
         </div>
@@ -14,7 +14,7 @@ function Container({ children, pageTitle, pageSubtitle, pageTag }) {
             <span className="pill-dot" aria-hidden="true" />
             {pageTag}
           </span>
-          <span className="helper">Atualizado agora</span>
+          <span className="helper">Atualizado localmente</span>
         </div>
       </div>
       {children}

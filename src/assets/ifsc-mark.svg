@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="ifsc-title">
+  <title id="ifsc-title">Marca IFSC estilizada</title>
+  <rect x="10" y="10" width="26" height="26" rx="4" fill="#1b7f5a" />
+  <rect x="10" y="42" width="26" height="26" rx="4" fill="#1b7f5a" />
+  <rect x="10" y="74" width="26" height="26" rx="4" fill="#1b7f5a" />
+  <rect x="42" y="74" width="26" height="26" rx="4" fill="#1b7f5a" />
+  <circle cx="92" cy="26" r="14" fill="#d62828" />
+  <rect x="42" y="10" width="26" height="26" rx="4" fill="#1b7f5a" opacity="0.8" />
+  <rect x="74" y="10" width="26" height="26" rx="4" fill="#1b7f5a" opacity="0.5" />
+  <rect x="42" y="42" width="26" height="26" rx="4" fill="#1b7f5a" opacity="0.6" />
+</svg>

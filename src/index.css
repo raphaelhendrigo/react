@@ -148,3 +148,43 @@ table {
     scroll-behavior: auto !important;
   }
 }
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --ink-900: #e2e8f0;
+  --ink-700: #cbd5f5;
+  --ink-500: #94a3b8;
+  --surface-0: #0f172a;
+  --surface-1: #111827;
+  --surface-2: #1f2937;
+  --accent-500: #38bdf8;
+  --accent-400: #7dd3fc;
+  --accent-50: rgba(56, 189, 248, 0.12);
+  --shadow-soft: 0 20px 60px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 16px 40px rgba(0, 0, 0, 0.3);
+  --border-subtle: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+:root[data-theme='dark'] body {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.12), transparent 35%),
+    radial-gradient(circle at 85% 10%, rgba(249, 115, 22, 0.12), transparent 45%),
+    linear-gradient(180deg, #0b1120 0%, #0f172a 60%, #111827 100%);
+}
+
+:root[data-theme='dark'] input,
+:root[data-theme='dark'] select,
+:root[data-theme='dark'] textarea {
+  background: rgba(15, 23, 42, 0.85);
+  border-color: rgba(148, 163, 184, 0.2);
+  color: var(--ink-900);
+}
+
+:root[data-theme='dark'] button {
+  background: #38bdf8;
+  color: #0b1220;
+}
+
+:root[data-theme='dark'] button:hover {
+  background: #7dd3fc;
+}

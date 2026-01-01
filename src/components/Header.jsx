@@ -4,19 +4,20 @@ function Header({ title, subtitle, navItems, active, onNavigate, children }) {
   return (
     <header className="topbar">
       <div className="brand">
-        <p className="eyebrow">Aurora Tecnologia</p>
+        <p className="eyebrow">IFSC · Programacao Frontend</p>
         <h1>{title}</h1>
         <p className="muted">{subtitle}</p>
         <div className="chip-row">
-          <span className="badge">Cloud</span>
-          <span className="badge">Dados</span>
-          <span className="badge">{'Seguran\u00e7a'}</span>
-          <span className="badge badge-outline">Produto</span>
+          <span className="badge">React</span>
+          <span className="badge">JSX</span>
+          <span className="badge">Hooks</span>
+          <span className="badge badge-outline">HTTP</span>
+          <span className="badge badge-outline">CSS</span>
           {children}
         </div>
       </div>
 
-      <nav className="nav" aria-label={'Se\u00e7\u00f5es do painel'}>
+      <nav className="nav" aria-label={'Secoes do projeto'}>
         {navItems.map((item) => (
           <button
             key={item.key}
